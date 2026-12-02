@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101010" />
+  <meta name="description" content="Adidas — стиль, комфорт и движение каждый день. Открой новую коллекцию." />
+  <title>adidas — Impossible Is Nothing</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">ДВИГАЙСЯ В СВОЁМ РИТМЕ <span>✦</span> НОВАЯ КОЛЛЕКЦИЯ</div>
+  <header class="header" id="top">
+    <a href="#top" class="brand" aria-label="Adidas — на главную">
+      <svg class="brand-mark" viewBox="0 0 88 62" aria-hidden="true"><path fill="currentColor" d="m0 46 13-22 18 31H13zm20-34L31 0l34 55H45zm28-3 9-9 31 55H70z"/><text x="44" y="61" text-anchor="middle" font-size="12" font-weight="900" font-family="Arial, sans-serif" fill="currentColor">adidas</text></svg>
+    </a>
+    <nav class="nav" id="navigation" aria-label="Основная навигация">
+      <a href="#collection">КОЛЛЕКЦИЯ</a>
+      <a href="#about">О БРЕНДЕ</a>
+      <a href="#contact">КОНТАКТЫ</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#collection" class="header-link">СМОТРЕТЬ <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> СЕЗОН 2026 / НОВОЕ ПОКОЛЕНИЕ</span>
+        <h1 id="hero-title">OWN<br>YOUR<br><em>MOVE.</em></h1>
+        <p>Твой стиль. Твои правила. Твоя энергия. Создавай движение каждый день вместе с adidas.</p>
+        <a class="button button-white" href="#collection">ОТКРЫТЬ КОЛЛЕКЦИЮ <span aria-hidden="true">↗</span></a>
+        <div class="hero-footer"><span>01 — 03 / СТИЛЬ В ДВИЖЕНИИ</span><span>SCROLL TO EXPLORE ↓</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Иллюстрация спортивного кроссовка">
+        <span class="hero-outline" aria-hidden="true">ADIDAS</span>
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <svg class="hero-shoe" viewBox="0 0 800 470" role="img" aria-label="Белый спортивный кроссовок с тремя чёрными полосами">
+          <defs>
+            <linearGradient id="shoeUpper" x1="0" y1="0" x2=".2" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#e8e8e6"/><stop offset="1" stop-color="#babcb9"/></linearGradient>
+            <linearGradient id="shoeSole" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#b9b9b7"/></linearGradient>
+            <filter id="shoeShadow" x="-30%" y="-40%" width="170%" height="190%"><feDropShadow dx="2" dy="26" stdDeviation="17" flood-color="#000" flood-opacity=".25"/></filter>
+          </defs>
+          <g transform="rotate(-13 395 240)" filter="url(#shoeShadow)">
+            <path d="M83 295c34-29 55-54 81-97 21-36 41-95 76-116 33-19 82-19 107-4 25 15 61 83 93 110 28 25 91 53 136 58 53 7 103 12 130 35 25 21 33 54 11 73-24 22-82 30-170 28H170c-75 0-105-20-105-46 0-18 7-30 18-41Z" fill="url(#shoeUpper)" stroke="#d5d5d2" stroke-width="5"/>
+            <path d="M66 329c66 24 174 16 253 15h290c65 0 102-7 118-24 17 16 24 40 5 58-18 17-57 23-120 24H166c-70 0-116-17-116-40 0-13 5-25 16-33Z" fill="url(#shoeSole)" stroke="#aaa" stroke-width="4"/>
+            <path d="M78 370c60 20 183 17 267 17h278c44 0 79-5 105-17" fill="none" stroke="#8e8f8d" stroke-width="5" stroke-linecap="round"/>
+            <path d="M199 160c46 24 92 46 147 73l-13 26-157-72Z" fill="#151515"/><path d="M226 122c46 30 98 56 154 81l-15 27-156-80Z" fill="#151515"/><path d="M261 94c45 29 96 55 145 77l-17 26-151-76Z" fill="#151515"/>
+            <path d="M145 271c73 16 143 15 203 9" stroke="#f7f7f6" stroke-width="11" stroke-linecap="round" fill="none"/><path d="M153 252c72 16 131 15 186 6" stroke="#fafafa" stroke-width="10" stroke-linecap="round" fill="none"/><path d="M170 232c61 13 113 11 156 4" stroke="#fafafa" stroke-width="9" stroke-linecap="round" fill="none"/>
+            <path d="M411 188c57 49 127 75 216 85" stroke="#a8aaa9" stroke-width="4" fill="none" opacity=".6"/><path d="M570 276c29 5 49 10 68 20" stroke="#a7a8a7" stroke-width="3" fill="none"/>
+            <path d="M104 297c17-29 28-54 44-75" stroke="#aeb0ad" stroke-width="4" fill="none"/>
+          </g>
+        </svg>
+        <div class="visual-label"><span>THE EVERYDAY ICON</span><strong>СТИЛЬ БЕЗ ГРАНИЦ</strong></div>
+        <span class="visual-index">/ 001</span>
+      </div>
+    </section>
+
+    <section class="collection section" id="collection" aria-labelledby="collection-title">
+      <div class="section-top"><span class="eyebrow dark">/ НАШ ВЫБОР</span><span class="small-note">ТВОЙ СЛЕДУЮЩИЙ ШАГ НАЧИНАЕТСЯ ЗДЕСЬ</span></div>
+      <div class="section-heading"><h2 id="collection-title">СОЗДАНО<br><em>ДЛЯ ДВИЖЕНИЯ.</em></h2><p>Форма, в которой комфорт встречает характер. Выбирай свой стиль.</p></div>
+      <div class="product-grid">
+        <article class="product-card"><div class="product-image product-one"><span class="product-number">01 / ORIGINALS</span><div class="symbol symbol-trefoil" aria-hidden="true">✳</div><span class="product-tag">HERITAGE / STREET</span></div><div class="product-meta"><div><h3>ORIGINALS</h3><p>Классика вне времени</p></div><span aria-hidden="true">↗</span></div></article>
+        <article class="product-card"><div class="product-image product-two"><span class="product-number">02 / RUNNING</span><div class="symbol symbol-fast" aria-hidden="true">➠</div><span class="product-tag">SPEED / POWER</span></div><div class="product-meta"><div><h3>RUNNING</h3><p>Энергия каждого шага</p></div><span aria-hidden="true">↗</span></div></article>
+        <article class="product-card"><div class="product-image product-three"><span class="product-number">03 / SPORTSWEAR</span><div class="symbol symbol-stripes" aria-hidden="true"><i></i><i></i><i></i></div><span class="product-tag">EVERYDAY / ACTIVE</span></div><div class="product-meta"><div><h3>SPORTSWEAR</h3><p>Комфорт на каждый день</p></div><span aria-hidden="true">↗</span></div></article>
+      </div>
+    </section>
+
+    <section class="statement" id="about" aria-labelledby="statement-title"><div class="statement-inner"><span class="eyebrow">/ ФИЛОСОФИЯ ADIDAS</span><h2 id="statement-title">IMPOSSIBLE<br>IS <em>NOTHING.</em></h2><p>Мы верим, что спорт способен менять жизнь. Не останавливайся. Экспериментируй. Будь собой.</p><a class="button button-outline" href="https://www.adidas.com/" target="_blank" rel="noopener noreferrer">УЗНАТЬ БОЛЬШЕ <span aria-hidden="true">↗</span></a></div><span class="statement-graphic" aria-hidden="true">///</span></section>
+
+    <section class="newsletter section" id="contact"><div><span class="eyebrow dark">/ ОСТАВАЙСЯ НА СВЯЗИ</span><h2>БУДЬ <em>В КУРСЕ.</em></h2><p>Узнавай первым о новинках и вдохновляйся новыми идеями.</p></div><form id="newsletter-form" class="newsletter-form"><label for="email">ТВОЙ EMAIL</label><div class="email-field"><input id="email" name="email" type="email" placeholder="example@mail.com" autocomplete="email" required /><button type="submit" aria-label="Подписаться">↗</button></div><p class="form-message" id="form-message" role="status" aria-live="polite">Демо-форма: данные никуда не отправляются.</p></form></section>
+  </main>
+
+  <footer class="footer"><a href="#top" class="footer-logo">adidas<span>®</span></a><p>© 2026 ADIDAS. ДЕМОНСТРАЦИОННЫЙ ЛЕНДИНГ.</p><a href="#top" class="back-top">НАВЕРХ ↑</a></footer>
+</body>
+</html>
